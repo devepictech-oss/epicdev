@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phone Cleaner - Clear Junk by Epic Dev helps you review duplicate photos, compress videos, tidy contacts, and clean up Gmail on iPhone.">
+  <link rel="canonical" href="https://devepictech-oss.github.io/epicdev/room/">
+  <title>Phone Cleaner - Clear Junk | Epic Dev</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #11274b;
+      background: #f4f9ff;
+      line-height: 1.6;
+    }
+
+    * { box-sizing: border-box; }
+
+    body { margin: 0; }
+
+    a { color: #144bb8; text-underline-offset: 0.2em; }
+
+    a:focus-visible { outline: 2px solid #144bb8; outline-offset: 4px; }
+
+    .container {
+      width: min(100% - 2rem, 54rem);
+      margin-inline: auto;
+    }
+
+    .site-header, footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem 1.5rem;
+      padding-block: 1.25rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 2rem;
+      padding: clamp(1.5rem, 5vw, 3rem);
+      border: 1px solid #c7def4;
+      border-radius: 1.5rem;
+      background: linear-gradient(135deg, #e6f1ff, #d9f5ff);
+    }
+
+    h1, h2, p { margin: 0; }
+
+    h1 {
+      margin-bottom: 0.75rem;
+      font-size: clamp(2rem, 5.5vw, 3.5rem);
+      letter-spacing: -0.04em;
+      line-height: 1.08;
+    }
+
+    p { color: #364c6d; }
+
+    .hero img {
+      width: clamp(5rem, 16vw, 9rem);
+      height: auto;
+      border-radius: 22%;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-block: 1rem;
+    }
+
+    .features section {
+      padding: 1.25rem;
+      border: 1px solid #d8e5f3;
+      border-radius: 1rem;
+      background: #fff;
+    }
+
+    h2 { margin-bottom: 0.35rem; font-size: 1.15rem; }
+
+    .features p + p { margin-top: 0.65rem; }
+
+    .email { grid-column: 1 / -1; }
+
+    footer { border-top: 1px solid #d8e5f3; }
+
+    @media (max-width: 36rem) {
+      .hero, .features { grid-template-columns: 1fr; }
+      .hero { gap: 1rem; }
+      .hero img { grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="container site-header">
+    <a href="https://devepictech-oss.github.io/epicdev/">Epic Dev</a>
+    <nav aria-label="App policies">
+      <a href="https://devepictech-oss.github.io/epicdev/room-privacy/">Privacy Policy</a>
+      <a href="https://devepictech-oss.github.io/epicdev/room-terms/">Terms of Use</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="app-name">
+      <div>
+        <h1 id="app-name">Phone Cleaner - Clear Junk</h1>
+        <p>Free up space on your iPhone by reviewing duplicate photos, compressing videos, and tidying up your contacts and Gmail inbox.</p>
+      </div>
+      <img src="app-icon.png" width="192" height="192" alt="">
+    </section>
+
+    <div class="features">
+      <section aria-labelledby="photos">
+        <h2 id="photos">Photos and videos</h2>
+        <p>Find duplicate and similar photos on your device. Review your selections before deleting anything, or save a smaller copy of a video while keeping the original.</p>
+      </section>
+
+      <section aria-labelledby="contacts">
+        <h2 id="contacts">Contacts</h2>
+        <p>Find duplicate entries and missing details. The app creates a local contact backup before a merge or deletion.</p>
+      </section>
+
+      <section class="email" aria-labelledby="gmail">
+        <h2 id="gmail">Optional Gmail cleanup</h2>
+        <p>If you connect Gmail, the app uses your account address and message details such as sender, subject, and date to show messages by category. It moves selected messages to Gmail Trash after you confirm.</p>
+        <p>Gmail requests go directly between your iPhone and Google. You can disconnect your account from the Email tab.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container">
+    <p>Phone Cleaner - Clear Junk by Epic Dev</p>
+    <a href="mailto:devepictech@gmail.com">Contact support</a>
+  </footer>
+</body>
+</html>
